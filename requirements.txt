@@ -1,0 +1,17 @@
+# Enhanced Port Scanner Requirements
+# This project uses only Python standard library modules
+# No external packages are required
+
+# Python version requirement
+python_requires>=3.6
+
+# Standard library modules used:
+# - socket: For network connections
+# - ipaddress: For IP address parsing
+# - argparse: For command line argument parsing
+# - sys: For system operations
+# - time: For timing and timestamps
+# - concurrent.futures: For threading
+# - typing: For type hints
+# - json: For JSON export
+# - csv: For CSV export
