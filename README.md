@@ -231,18 +231,6 @@ Enable verbose output to see detailed scan progress:
 python port_scanner.py 192.168.1.1 22 -v
 ```
 
-## Contributing
-
-Contributions are welcome! Please feel free to submit:
-- Bug reports
-- Feature requests
-- Code improvements
-- Documentation updates
-
-## License
-
-This project is open source and available under the MIT License.
-
 ## Acknowledgments
 
 - Major inspiration: Nmap (`https://nmap.org/`)
